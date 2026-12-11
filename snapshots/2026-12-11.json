@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-12-11T13:00:57.308Z",
+  "timestampET": "12/11/2026, 8:00:57 AM",
+  "system": {
+    "jobScan": "off",
+    "statsExport": "off",
+    "gateway": "LiteLLM → Groq / NVIDIA NIM / OpenRouter / Ollama"
+  },
+  "aiCosts": {
+    "totalSpent": 0.0651,
+    "totalCalls": 51916
+  }
+}
