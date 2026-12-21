@@ -43,4 +43,4 @@ Node.js · LiteLLM gateway · Groq · NVIDIA NIM · OpenRouter · Ollama · Qdra
 
 ---
 
-*Built by Thousifuddin Shaik — MS CS @ IU Indianapolis · CSM · CSPO · thousifsk3@gmail.com*
+*Built by Thousifuddin Shaik — MS CS @ IU Indianapolis · CSM · CSPO · [thousifshaik.com](https://thousifshaik.com)*
